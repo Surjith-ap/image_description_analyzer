@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Results - Image Variation Generator{% endblock %}
+
+{% block content %}
+<div class="px-4 py-6 sm:px-0">
+    <div class="text-center mb-8">
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">Your Image Variations</h2>
+        <p class="text-lg text-gray-600">Generated variations are displayed below</p>
+    </div>
+
+    <!-- Back to Upload -->
+    <div class="mb-6">
+        <a href="{{ url_for('index') }}" class="inline-flex items-center px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition-colors">
+            <i class="fas fa-arrow-left mr-2"></i>
+            Create New Variations
+        </a>
+    </div>
+
+    <!-- Results will be populated by JavaScript -->
+    <div id="results-container">
+        <div class="text-center py-12">
+            <i class="fas fa-images text-6xl text-gray-300 mb-4"></i>
+            <p class="text-gray-500">No results to display</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,224 @@
+# Image Variation Generator Web App - Project Instructions
+
+## Project Overview
+A web application that allows users to upload a single image and automatically generate multiple creative variations using predefined prompts and AI models. The app will streamline the creative process by batch-processing variations in one workflow.
+
+## Tech Stack Recommendation
+
+### Backend (Python)
+- **Framework**: Flask (lightweight, perfect for this use case)
+- **File Handling**: Werkzeug (built into Flask)
+- **Image Processing**: Pillow (PIL)
+- **AI Integration**: Google Gemini Pro API
+- **Database**: SQLite (for storing prompts and user sessions)
+- **Environment Management**: python-dotenv
+- **HTTP Requests**: requests library
+
+### Frontend
+- **Base**: HTML5, CSS3, JavaScript (ES6+)
+- **Styling**: Tailwind CSS (utility-first, easy to use)
+- **File Upload UI**: Dropzone.js or native HTML5 drag-and-drop
+- **Image Display**: Lightbox library for viewing results
+- **Progress Tracking**: Custom JavaScript for batch processing status
+
+### Development Tools
+- **Package Management**: pip with requirements.txt
+- **Environment**: Virtual environment (venv)
+- **Code Structure**: MVC pattern with Flask blueprints
+
+## Project Structure
+```
+image_variation_app/
+├── app.py                  # Main Flask application
+├── requirements.txt        # Python dependencies
+├── .env                   # Environment variables (API keys)
+├── .gitignore             # Git ignore file
+├── config.py              # Configuration settings
+├── static/
+│   ├── css/
+│   │   └── style.css      # Custom styles
+│   ├── js/
+│   │   └── main.js        # Frontend JavaScript
+│   └── uploads/           # Uploaded images storage
+├── templates/
+│   ├── base.html          # Base template
+│   ├── index.html         # Main upload page
+│   └── results.html       # Results display page
+├── utils/
+│   ├── __init__.py
+│   ├── image_processor.py # Image handling utilities
+│   ├── ai_client.py       # Gemini API client
+│   └── prompt_manager.py  # Prompt storage and management
+└── prompts.txt            # Your manually curated prompts
+```
+
+## Phase 1: Core Setup (Week 1)
+
+### 1.1 Environment Setup
+```bash
+# Create virtual environment
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+# Install dependencies
+pip install flask pillow requests python-dotenv google-generativeai
+```
+
+### 1.2 Basic Flask App Structure
+- Create main app.py with basic routes
+- Set up configuration management
+- Create base HTML template with Tailwind CSS
+- Implement file upload endpoint
+
+### 1.3 Gemini Integration Setup
+- Get Gemini Pro API key from Google AI Studio
+- Create AI client wrapper
+- Test basic image-to-image generation
+
+## Phase 2: Core Functionality (Week 2)
+
+### 2.1 Image Upload System
+- Implement secure file upload with validation
+- Image preprocessing (resize, format conversion if needed)
+- Temporary storage management
+
+### 2.2 Prompt Management
+- Create prompt storage system (text file or SQLite)
+- Build prompt selection interface
+- Allow users to select which prompts to use
+
+### 2.3 Batch Processing Engine
+- Implement queue system for multiple generations
+- Progress tracking and status updates
+- Error handling for failed generations
+
+## Phase 3: User Interface (Week 3)
+
+### 3.1 Upload Interface
+- Drag-and-drop image upload
+- Image preview functionality
+- Prompt selection checkboxes/interface
+
+### 3.2 Results Display
+- Grid layout for generated variations
+- Individual image download options
+- Bulk download as ZIP file
+- Comparison view with original
+
+### 3.3 Progress & Feedback
+- Real-time progress bars
+- Generation status indicators
+- Error message handling
+
+## Phase 4: Enhancement & Polish (Week 4)
+
+### 4.1 Advanced Features
+- Image quality settings
+- Custom prompt input option
+- Generation history/sessions
+- Basic user preferences
+
+### 4.2 Performance Optimization
+- Image compression for web display
+- Async processing for better UX
+- Caching strategies
+
+### 4.3 Deployment Preparation
+- Environment configuration
+- Static file optimization
+- Basic security measures
+
+## Key Implementation Details
+
+### Gemini Pro Integration
+```python
+# Example API call structure
+import google.generativeai as genai
+
+def generate_variation(image_path, prompt):
+    genai.configure(api_key="YOUR_API_KEY")
+    model = genai.GenerativeModel('gemini-pro-vision')
+    
+    # Upload image and generate variation
+    # Return generated image
+```
+
+### File Upload Security
+- Validate file types (JPEG, PNG, WebP)
+- Limit file sizes (e.g., 10MB max)
+- Sanitize filenames
+- Use temporary storage with cleanup
+
+### Frontend Workflow
+1. User uploads image → Preview displays
+2. User selects prompts → Checkboxes/list interface
+3. User clicks "Generate" → Batch processing starts
+4. Progress updates → Real-time status
+5. Results display → Grid of variations
+6. Download options → Individual or bulk
+
+## Prompt Integration Strategy
+Since you'll manually paste prompts:
+- Store in a simple text file (one prompt per line)
+- Create categories if needed (artistic, mood, style, etc.)
+- Allow easy addition/removal through admin interface
+- Consider prompt weighting/popularity tracking
+
+## API Rate Limiting Considerations
+- Implement delays between API calls
+- Queue management for large batches
+- User feedback for processing time estimates
+- Graceful handling of API limits
+
+## Local Development Commands
+```bash
+# Start development server
+python app.py
+
+# Install new dependencies
+pip install package_name
+pip freeze > requirements.txt
+
+# Database initialization (if using SQLite)
+python -c "from app import init_db; init_db()"
+```
+
+## Deployment Options
+1. **Local/Demo**: Run with Flask development server
+2. **Cloud**: Deploy to Heroku, Railway, or DigitalOcean
+3. **VPS**: Use Gunicorn + Nginx for production
+
+## Security Considerations
+- Never commit API keys to version control
+- Implement file upload validation
+- Use HTTPS in production
+- Regular cleanup of temporary files
+- Rate limiting for API abuse prevention
+
+## Testing Strategy
+- Test with various image formats and sizes
+- Validate prompt processing
+- Check batch generation limits
+- Test error scenarios (API failures, invalid files)
+
+## Success Metrics
+- Successful image upload and processing
+- Multiple variations generated per prompt set
+- Intuitive user experience
+- Reasonable processing times
+- Reliable error handling
+
+## Next Steps After MVP
+- User accounts and generation history
+- Advanced prompt customization
+- Multiple AI model support
+- Social sharing features
+- Premium features (higher quality, more prompts)
+
+## Estimated Timeline
+- **Total Development Time**: 3-4 weeks
+- **MVP (Basic functionality)**: 2 weeks
+- **Polish & Enhancement**: 1-2 weeks
+- **Testing & Deployment**: 1 week
+
+This plan balances ease of development with powerful functionality, leveraging your Python expertise while keeping the frontend approachable.

@@ -1,0 +1,1438 @@
+{
+  "favorites": [],
+  "custom_prompts": [],
+  "usage_stats": {
+    "Transform into a watercolor painting style with soft, flowing brushstrokes": {
+      "count": 1,
+      "first_used": "2025-09-16T00:51:30.469170",
+      "last_used": "2025-09-16T00:51:30.469170"
+    },
+    "1, A professional, cinematic realistic fashion photograph of a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.783990",
+      "last_used": "2025-09-16T01:31:14.629718"
+    },
+    "dapper and confident young man. He is wearing reflective": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.785062",
+      "last_used": "2025-09-16T01:31:14.640714"
+    },
+    "sunglasses and is dressed in a sharp, dark, pinstripe three-": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.786063",
+      "last_used": "2025-09-16T01:31:14.643714"
+    },
+    "piece suit, complemented by a crisp white shirt and a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.786063",
+      "last_used": "2025-09-16T01:31:14.646712"
+    },
+    "patterned tie. A heavy, dark wool overcoat is elegantly": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.787070",
+      "last_used": "2025-09-16T01:31:14.648711"
+    },
+    "draped over his shoulders. The man is captured in a candid,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.787070",
+      "last_used": "2025-09-16T01:31:14.650715"
+    },
+    "sophisticated pose, looking down as he adjusts his shirt cuff.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.787070",
+      "last_used": "2025-09-16T01:31:14.654152"
+    },
+    "The setting is a modern urban environment, with the subject": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.788484",
+      "last_used": "2025-09-16T01:31:14.658514"
+    },
+    "standing before a sleek building with large, dark, reflective": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.788484",
+      "last_used": "2025-09-16T01:31:14.662975"
+    },
+    "glass windows. The lighting is moody and natural, creating": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.789494",
+      "last_used": "2025-09-16T01:31:14.665975"
+    },
+    "soft, dramatic shadows and highlighting the textures of the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.790703",
+      "last_used": "2025-09-16T01:31:14.668974"
+    },
+    "fabric. The overall aesthetic is cinematic, high-end, and": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.790703",
+      "last_used": "2025-09-16T01:31:14.670977"
+    },
+    "powerful. Men's fashion editorial, photorealistic, hyper-": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.791698",
+      "last_used": "2025-09-16T01:31:14.673983"
+    },
+    "detailed, sharp focus, cinematic color grading,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.791698",
+      "last_used": "2025-09-16T01:31:14.675983"
+    },
+    "8K resolution, hyperrealistic, FHD, Sony Lens. Important": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.792697",
+      "last_used": "2025-09-16T01:31:14.677986"
+    },
+    "Things to Follow. Make sure the face features are exactly as": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.792697",
+      "last_used": "2025-09-16T01:31:14.680982"
+    },
+    "from the uploaded image.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.792697",
+      "last_used": "2025-09-16T01:31:14.682987"
+    },
+    "2, A stylish young man, facial will be 100% same as the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.793861",
+      "last_used": "2025-09-16T01:31:14.685992"
+    },
+    "reference image, with sharp features and dark tousled hair": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.793861",
+      "last_used": "2025-09-16T01:31:14.689112"
+    },
+    "parted naturally. He is leaning casually against a vintage": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.794859",
+      "last_used": "2025-09-16T01:31:14.691118"
+    },
+    "suitcase. He wears a textured brown blazer over an open-": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.794859",
+      "last_used": "2025-09-16T01:31:14.694118"
+    },
+    "collar dark brown shirt, slightly unbuttoned at the top,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.795861",
+      "last_used": "2025-09-16T01:31:14.696625"
+    },
+    "paired with high-waisted light beige pleated trousers and a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.795861",
+      "last_used": "2025-09-16T01:31:14.699849"
+    },
+    "dark belt. The aesthetic is elegant and retro-inspired, with": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.796859",
+      "last_used": "2025-09-16T01:31:14.703039"
+    },
+    "earthy tones. Minimalistic indoor background, cinematic": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.796859",
+      "last_used": "2025-09-16T01:31:14.706041"
+    },
+    "warm natural lighting. Important Instruction to Follow : Make": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.797879",
+      "last_used": "2025-09-16T01:31:14.709046"
+    },
+    "sure to copy and keep all the face characters as itself from": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.798871",
+      "last_used": "2025-09-16T01:31:14.712048"
+    },
+    "the uploaded reference image. Ultra-high resolution": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.798871",
+      "last_used": "2025-09-16T01:31:14.715046"
+    },
+    "(3024x5376+). (Ratio 9:16)and artistic.": {
+      "count": 28,
+      "first_used": "2025-09-16T01:08:05.800174",
+      "last_used": "2025-09-16T01:31:15.476072"
+    },
+    "3, Place me sitting on the bonnet of a white": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.800174",
+      "last_used": "2025-09-16T01:31:14.722048"
+    },
+    "Range Rover Defender, with mountains and sunset in the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.801178",
+      "last_used": "2025-09-16T01:31:14.724046"
+    },
+    "background, casual travel outfit, DSLR travel photo style.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.802176",
+      "last_used": "2025-09-16T01:31:14.727049"
+    },
+    "Important Things to Follow. Make sure the face features are": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.802176",
+      "last_used": "2025-09-16T01:31:14.730047"
+    },
+    "exactly as from the uploaded image.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.803172",
+      "last_used": "2025-09-16T01:31:14.733048"
+    },
+    "4, A cinematic low-light portrait of a stylish South Asian man": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.804371",
+      "last_used": "2025-09-16T01:31:14.736062"
+    },
+    "lounging on a vintage leather couch, wearing an open button": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.804371",
+      "last_used": "2025-09-16T01:31:14.739059"
+    },
+    "silk shirt, layered necklace, and round sunglasses. He holds a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.805370",
+      "last_used": "2025-09-16T01:31:14.741062"
+    },
+    "cigar in one hand and a crystal glass of whiskey in the other.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.806760",
+      "last_used": "2025-09-16T01:31:14.744071"
+    },
+    "Warm golden light highlights the smoke around him, while": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.806760",
+      "last_used": "2025-09-16T01:31:14.747072"
+    },
+    "the background stays dark and moody. Expression confident,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.807969",
+      "last_used": "2025-09-16T01:31:14.750071"
+    },
+    "exuding power and calm authority.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.807969",
+      "last_used": "2025-09-16T01:31:14.753071"
+    },
+    "Ultra photorealistic, cinematic shadows, 8K quality.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.807969",
+      "last_used": "2025-09-16T01:31:14.756071"
+    },
+    "Important Instruction to Follow : Make sure to copy and keep": {
+      "count": 8,
+      "first_used": "2025-09-16T01:08:05.809437",
+      "last_used": "2025-09-16T01:31:15.271509"
+    },
+    "all the face characters as itself from the uploaded reference": {
+      "count": 8,
+      "first_used": "2025-09-16T01:08:05.810444",
+      "last_used": "2025-09-16T01:31:15.273510"
+    },
+    "image. Ultra-high resolution (3024x5376+). (Ratio 9:16)and": {
+      "count": 8,
+      "first_used": "2025-09-16T01:08:05.810444",
+      "last_used": "2025-09-16T01:31:15.276510"
+    },
+    "artistic.": {
+      "count": 8,
+      "first_used": "2025-09-16T01:08:05.811719",
+      "last_used": "2025-09-16T01:31:15.278508"
+    },
+    "5, Golden hour dreamscape. A stylish young man, lost in": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.813036",
+      "last_used": "2025-09-16T01:31:14.769084"
+    },
+    "thought amidst a field of ethereal, sun-kissed white pampas": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.814257",
+      "last_used": "2025-09-16T01:31:14.772081"
+    },
+    "grass. He's dressed in a relaxed, loose-fitting white button-up": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.814257",
+      "last_used": "2025-09-16T01:31:14.775082"
+    },
+    "shirt and matching trousers, embodying a serene, boho": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.815265",
+      "last_used": "2025-09-16T01:31:14.778079"
+    },
+    "aesthetic. Bathed in the warm, hazy glow of sunset, he": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.815265",
+      "last_used": "2025-09-16T01:31:14.781081"
+    },
+    "stands naturally, one hand gently holding a single pampas": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.816265",
+      "last_used": "2025-09-16T01:31:14.784080"
+    },
+    "stem, the other casually in his pocket. His gaze is soft and": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.817270",
+      "last_used": "2025-09-16T01:31:14.787081"
+    },
+    "contemplative, directed downwards. The background is a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.818266",
+      "last_used": "2025-09-16T01:31:14.790082"
+    },
+    "beautiful, soft-focus blur of pampas catching the last rays of": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.819261",
+      "last_used": "2025-09-16T01:31:14.793082"
+    },
+    "light, creating a magical, glowing atmosphere. Capture this": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.819261",
+      "last_used": "2025-09-16T01:31:14.795080"
+    },
+    "moment in a cinematic, film-like style with warm, honeyed": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.820262",
+      "last_used": "2025-09-16T01:31:14.798080"
+    },
+    "tones and a soft, dreamy focus. The shot should be a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.821261",
+      "last_used": "2025-09-16T01:31:14.800080"
+    },
+    "medium, eye-level wide-angle frame. Crucially, his facial": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.821261",
+      "last_used": "2025-09-16T01:31:14.803082"
+    },
+    "features must be an exact match to the provided reference": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.822266",
+      "last_used": "2025-09-16T01:31:14.805080"
+    },
+    "image. Render in ultra-high resolution (3024x5376+) with a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.822266",
+      "last_used": "2025-09-16T01:31:14.808080"
+    },
+    "9:16 aspect ratio for an artistic, scroll-stopping portrait.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.823266",
+      "last_used": "2025-09-16T01:31:14.810088"
+    },
+    "6, A cinematic, moody photograph of a young man standing in a lush": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.824764",
+      "last_used": "2025-09-16T01:31:14.812080"
+    },
+    "green field of tall grass under a cloudy, overcast sky. He is wearing a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.825810",
+      "last_used": "2025-09-16T01:31:14.815088"
+    },
+    "loose, dark button-up shirt and dark trousers. His posture is": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.825810",
+      "last_used": "2025-09-16T01:31:14.817090"
+    },
+    "expressive and dramatic, leaning slightly backward with one arm": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.826877",
+      "last_used": "2025-09-16T01:31:14.820089"
+    },
+    "outstretched and palm open, as if embracing the wind or the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.827876",
+      "last_used": "2025-09-16T01:31:14.822089"
+    },
+    "moment. His head is tilted back, eyes closed, and he is wearing": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.828878",
+      "last_used": "2025-09-16T01:31:14.825089"
+    },
+    "large, over-ear silver headphones, giving a sense of calm and": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.828878",
+      "last_used": "2025-09-16T01:31:14.827089"
+    },
+    "emotional release. The perspective is slightly low-angle, with": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.829876",
+      "last_used": "2025-09-16T01:31:14.829092"
+    },
+    "blurred grass in the foreground creating a dreamy depth of field.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.830877",
+      "last_used": "2025-09-16T01:31:14.832092"
+    },
+    "The overall color grading is muted green and gray tones, with soft,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.831879",
+      "last_used": "2025-09-16T01:31:14.834091"
+    },
+    "diffused natural lighting for a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.832878",
+      "last_used": "2025-09-16T01:31:14.837091"
+    },
+    "serene, reflective, and slightly melancholic mood. The image feels": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.833876",
+      "last_used": "2025-09-16T01:31:14.840091"
+    },
+    "cinematic, atmospheric, and intimate,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.834877",
+      "last_used": "2025-09-16T01:31:14.842810"
+    },
+    "capturing a quiet moment of solitude and freedom. Important": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.836384",
+      "last_used": "2025-09-16T01:31:14.844820"
+    },
+    "Instruction to Follow : Make sure to copy and keep all the face": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.837390",
+      "last_used": "2025-09-16T01:31:14.847818"
+    },
+    "characters as itself from the uploaded reference image. Ultra-high": {
+      "count": 8,
+      "first_used": "2025-09-16T01:08:05.837895",
+      "last_used": "2025-09-16T01:31:15.322954"
+    },
+    "resolution (3024x5376+). (Ratio 9:16)and artistic.": {
+      "count": 12,
+      "first_used": "2025-09-16T01:08:05.841046",
+      "last_used": "2025-09-16T01:31:15.325952"
+    },
+    "7, Ultra-realistic cinematic close-up of a rugged person riding a powerful": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.841046",
+      "last_used": "2025-09-16T01:31:14.854819"
+    },
+    "dark brown horse with a distinct white mark on its forehead at sunset.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.842044",
+      "last_used": "2025-09-16T01:31:14.857816"
+    },
+    "The man is dressed in a stylish, worn-in brown leather jacket with visible": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.843045",
+      "last_used": "2025-09-16T01:31:14.861816"
+    },
+    "stitching and texture, layered over a clean white polo shirt. He wears": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.844044",
+      "last_used": "2025-09-16T01:31:14.866818"
+    },
+    "beige slim-fit pants with subtle dirt marks near the knees, and a dark": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.844044",
+      "last_used": "2025-09-16T01:31:14.868822"
+    },
+    "leather belt with a matte metal buckle. Face with the face from the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.845047",
+      "last_used": "2025-09-16T01:31:14.871824"
+    },
+    "uploaded image, keeping the facial features exactly the same. slightly": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.846881",
+      "last_used": "2025-09-16T01:31:14.874819"
+    },
+    "wind-blown hair. He sports sleek black aviator sunglasses that reflect": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.846881",
+      "last_used": "2025-09-16T01:31:14.877817"
+    },
+    "the fading orange sky. His posture is confident and commanding as he": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.848056",
+      "last_used": "2025-09-16T01:31:14.882154"
+    },
+    "holds a polished wooden stick in his right hand, slightly extended": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.849079",
+      "last_used": "2025-09-16T01:31:14.886160"
+    },
+    "behind him, suggesting movement and action. The horse's bridle and": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.850085",
+      "last_used": "2025-09-16T01:31:14.889158"
+    },
+    "saddle are crafted from high-quality black leather with detailed metal": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.851079",
+      "last_used": "2025-09-16T01:31:14.891161"
+    },
+    "fittings, and its muscles are tense and defined, giving a sense of speed": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.852081",
+      "last_used": "2025-09-16T01:31:14.894171"
+    },
+    "and strength. The background features blurred green trees and a soft-": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.853082",
+      "last_used": "2025-09-16T01:31:14.898168"
+    },
+    "focus pale orange and pink sky, with dust clouds rising from the ground,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.854142",
+      "last_used": "2025-09-16T01:31:14.902170"
+    },
+    "adding depths and realism. The lighting captures the warmth of the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.855733",
+      "last_used": "2025-09-16T01:31:14.906171"
+    },
+    "golden hour, highlighting textures on the leather and fabric, while soft": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.856739",
+      "last_used": "2025-09-16T01:31:14.910169"
+    },
+    "shadows enhance the contours of the man and the horse. The": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.856739",
+      "last_used": "2025-09-16T01:31:14.914175"
+    },
+    "atmosphere is intense, adventurous, and cinematic, evoking themes of": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.857738",
+      "last_used": "2025-09-16T01:31:14.917170"
+    },
+    "bravery, determination, and motion. Important Instruction to Follow :": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.858739",
+      "last_used": "2025-09-16T01:31:14.919171"
+    },
+    "Make sure to copy and keep all the face characters as itself from the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.859742",
+      "last_used": "2025-09-16T01:31:14.922171"
+    },
+    "uploaded reference image. Ultra-high resolution (3024x5376+). (Ratio": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.861739",
+      "last_used": "2025-09-16T01:31:14.925170"
+    },
+    "9:16)and artistic.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.861739",
+      "last_used": "2025-09-16T01:31:14.927171"
+    },
+    "8, Create a retro vintage grainy but bright image of the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.863191",
+      "last_used": "2025-09-16T01:31:14.931169"
+    },
+    "reference picture but draped in a perfect red wine color": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.864208",
+      "last_used": "2025-09-16T01:31:14.935174"
+    },
+    "Pinteresty aesthetic retro shirt with white pant and holding a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.865391",
+      "last_used": "2025-09-16T01:31:14.939176"
+    },
+    "rose flower in hands. It must feel like a 90s movie and": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.866701",
+      "last_used": "2025-09-16T01:31:14.945173"
+    },
+    "romanticising windy environment. The boy is standing": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.867698",
+      "last_used": "2025-09-16T01:31:14.950172"
+    },
+    "against a solid wall deep shadows and contrast drama,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.868695",
+      "last_used": "2025-09-16T01:31:14.955175"
+    },
+    "creating a mysterious and artistic atmosphere where the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.869698",
+      "last_used": "2025-09-16T01:31:14.959171"
+    },
+    "lighting is warm with a golden tones of evoking a sunset or": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.871230",
+      "last_used": "2025-09-16T01:31:14.964171"
+    },
+    "golden hour glow. The background is minimalist and slightly": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.871230",
+      "last_used": "2025-09-16T01:31:14.968279"
+    },
+    "textured. The expression on her face is moody, calm yet": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.872487",
+      "last_used": "2025-09-16T01:31:14.971278"
+    },
+    "happy and introspective. Important Instruction to Follow :": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.874493",
+      "last_used": "2025-09-16T01:31:14.976278"
+    },
+    "Make sure to copy and keep all the face characters as itself": {
+      "count": 8,
+      "first_used": "2025-09-16T01:08:05.875489",
+      "last_used": "2025-09-16T01:31:15.244425"
+    },
+    "from the uploaded reference image. Ultra-high resolution": {
+      "count": 8,
+      "first_used": "2025-09-16T01:08:05.876488",
+      "last_used": "2025-09-16T01:31:15.247424"
+    },
+    "9, Hyper-realistic portrait 8K.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.878491",
+      "last_used": "2025-09-16T01:31:14.988277"
+    },
+    "Look: Sky blue shirt, white trousers, loafers, sunglasses.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.879578",
+      "last_used": "2025-09-16T01:31:14.991277"
+    },
+    "Action: Adjusting his sunglasses with one hand, holding": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.880785",
+      "last_used": "2025-09-16T01:31:14.993278"
+    },
+    "bouquet in the other.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.882030",
+      "last_used": "2025-09-16T01:31:14.996287"
+    },
+    "Setting: Beachside balcony with ocean waves behind.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.883029",
+      "last_used": "2025-09-16T01:31:14.998288"
+    },
+    "Mood: Refreshing, romantic, breezy.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.884029",
+      "last_used": "2025-09-16T01:31:15.001286"
+    },
+    "10, Create an 8K ultra-realistic portrait of the same face": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.885030",
+      "last_used": "2025-09-16T01:31:15.003288"
+    },
+    "reference, featuring the subject in a black turtleneck sweater,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.886029",
+      "last_used": "2025-09-16T01:31:15.005285"
+    },
+    "a grey checked blazer, slim-fit dark jeans, and sunglasses. He": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.887039",
+      "last_used": "2025-09-16T01:31:15.008286"
+    },
+    "is leaning casually on a rooftop balcony railing with one arm": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.888318",
+      "last_used": "2025-09-16T01:31:15.010336"
+    },
+    "while holding a book in the other hand. The scene is set": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.890499",
+      "last_used": "2025-09-16T01:31:15.013339"
+    },
+    "during golden hour, with the warm light highlighting a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.890499",
+      "last_used": "2025-09-16T01:31:15.016339"
+    },
+    "cinematic city skyline in the background, capturing an": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.891618",
+      "last_used": "2025-09-16T01:31:15.020348"
+    },
+    "intellectual, reflective, and cinematic mood. Important": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.893627",
+      "last_used": "2025-09-16T01:31:15.024678"
+    },
+    "Instruction to Follow : Make sure to copy and keep all the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.895626",
+      "last_used": "2025-09-16T01:31:15.028678"
+    },
+    "face characters as itself from the uploaded reference image.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.896626",
+      "last_used": "2025-09-16T01:31:15.032679"
+    },
+    "Ultra-high resolution (3024x5376+). (Ratio 9:16)and artistic.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.897625",
+      "last_used": "2025-09-16T01:31:15.035904"
+    },
+    "11, Generate a hyper-realistic 8K photo taken from an overhead": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.898625",
+      "last_used": "2025-09-16T01:31:15.038905"
+    },
+    "high-angle perspective in a 3:4 full-body composition. The": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.899625",
+      "last_used": "2025-09-16T01:31:15.040904"
+    },
+    "subject, lying relaxed on the hood of an orange Lamborghini": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.901627",
+      "last_used": "2025-09-16T01:31:15.042906"
+    },
+    "Urus inside a dimly lit basement garage, wears a crisp white": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.902626",
+      "last_used": "2025-09-16T01:31:15.045908"
+    },
+    "open-collar shirt, brown trousers, polished shoes, and a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.903628",
+      "last_used": "2025-09-16T01:31:15.047908"
+    },
+    "leather strap watch. A tattoo is visible on his forearm, while": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.904625",
+      "last_used": "2025-09-16T01:31:15.050907"
+    },
+    "soft sunbeam lighting enhances the natural reflections on": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.906625",
+      "last_used": "2025-09-16T01:31:15.052906"
+    },
+    "the car. The image features cinematic warm color grading,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.907627",
+      "last_used": "2025-09-16T01:31:15.055907"
+    },
+    "shallow depth of field, and creamy bokeh, creating a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.910009",
+      "last_used": "2025-09-16T01:31:15.058904"
+    },
+    "luxurious, billionaire-style vibe. Important Instruction to": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.910009",
+      "last_used": "2025-09-16T01:31:15.060908"
+    },
+    "Follow : Make sure to copy and keep all the face characters": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.911496",
+      "last_used": "2025-09-16T01:31:15.063907"
+    },
+    "as itself from the uploaded reference image. Ultra-high": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.912624",
+      "last_used": "2025-09-16T01:31:15.065907"
+    },
+    "12, place me sitting at a super elegant table. I am wearing an all-": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.915934",
+      "last_used": "2025-09-16T01:31:15.070907"
+    },
+    "black suit black shirt with a silver watch visible on my wrist.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.916930",
+      "last_used": "2025-09-16T01:31:15.072904"
+    },
+    "The atmosphere should be refined and luxurious, with a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.919099",
+      "last_used": "2025-09-16T01:31:15.075907"
+    },
+    "sophisticated setting - a modern fine-dining restaurant or a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.920110",
+      "last_used": "2025-09-16T01:31:15.077903"
+    },
+    "high-end lounge, with soft ambient lighting, crystal glasses,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.921110",
+      "last_used": "2025-09-16T01:31:15.079906"
+    },
+    "and polished details on the table. Keep my exact facial": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.923500",
+      "last_used": "2025-09-16T01:31:15.083200"
+    },
+    "features from the reference photo, blending naturally with": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.924499",
+      "last_used": "2025-09-16T01:31:15.085200"
+    },
+    "the scene. Hyper-realistic, cinematiC stylish, and classy": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.926497",
+      "last_used": "2025-09-16T01:31:15.087200"
+    },
+    "mood.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.927954",
+      "last_used": "2025-09-16T01:31:15.090969"
+    },
+    "13, Create a black-and-white portrait of a young man standing in": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.929427",
+      "last_used": "2025-09-16T01:31:15.092970"
+    },
+    "front of a moving subway train. He is wearing a textured": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.930455",
+      "last_used": "2025-09-16T01:31:15.095840"
+    },
+    "black sweater and a silver cross necklace. His hair is medium-": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.931919",
+      "last_used": "2025-09-16T01:31:15.098846"
+    },
+    "length and wavy, and his skin is fair and flawless. The lighting": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.932945",
+      "last_used": "2025-09-16T01:31:15.100846"
+    },
+    "is soft but focused, highlighting his intense, serious": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.935019",
+      "last_used": "2025-09-16T01:31:15.102846"
+    },
+    "expression. He stands centered, facing the camera with one": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.936343",
+      "last_used": "2025-09-16T01:31:15.105846"
+    },
+    "hand held across his chest. The train is blurred in motion": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.938336",
+      "last_used": "2025-09-16T01:31:15.107845"
+    },
+    "behind him for a dramatic effect. Maintain a moody,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.939736",
+      "last_used": "2025-09-16T01:31:15.109846"
+    },
+    "cinematic tone. Important Instruction to Follow : Make sure": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.941210",
+      "last_used": "2025-09-16T01:31:15.112845"
+    },
+    "to copy and keep all the face characters as itself from the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.942216",
+      "last_used": "2025-09-16T01:31:15.114845"
+    },
+    "uploaded reference image. Ultra-high resolution": {
+      "count": 8,
+      "first_used": "2025-09-16T01:08:05.943971",
+      "last_used": "2025-09-16T01:31:15.214424"
+    },
+    "14, Create an ultra-realistic night-time portrait of a young man standing near the Arc de": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.946978",
+      "last_used": "2025-09-16T01:31:15.121847"
+    },
+    "Triomphe at Place Charles de Gaulle in Paris. Background: The Arc de Triomphe is fully": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.947977",
+      "last_used": "2025-09-16T01:31:15.124846"
+    },
+    "visible and brightly illuminated in the center of the frame, with deep shadows and": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.950241",
+      "last_used": "2025-09-16T01:31:15.126846"
+    },
+    "warm street lights glowing softly in the background. The classic \"Place Charles de": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.951410",
+      "last_used": "2025-09-16T01:31:15.129847"
+    },
+    "Gaulle\" street sign is clearly visible on the ornate lamppost to the right side of the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.953422",
+      "last_used": "2025-09-16T01:31:15.131845"
+    },
+    "subject.Lighting & Color: Maintain the warm, ambient nighttime lighting with subtle": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.955422",
+      "last_used": "2025-09-16T01:31:15.133846"
+    },
+    "yellow-orange glows from the streetlights. Capture the same soft shadows and realistic": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.956760",
+      "last_used": "2025-09-16T01:31:15.136846"
+    },
+    "noise/grain present in the original image. Apply similar color grading - warm highlights,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.957915",
+      "last_used": "2025-09-16T01:31:15.139458"
+    },
+    "deep shadows, and slightly muted tones to evoke a cinematic, moody feel. Pose &": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.959915",
+      "last_used": "2025-09-16T01:31:15.141468"
+    },
+    "Angle: The subject is facing left, head tilted upward at a ~45-degree angle, with eyes": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.960915",
+      "last_used": "2025-09-16T01:31:15.144468"
+    },
+    "closed and a serene, introspective expression. The camera angle is slightly low and": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.962681",
+      "last_used": "2025-09-16T01:31:15.146467"
+    },
+    "tilted upward, capturing the chest-up view in a three-quarter profile from the left side.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.964139",
+      "last_used": "2025-09-16T01:31:15.149464"
+    },
+    "The pose must be relaxed, with hands in jacket pockets, shoulders naturally slouched,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.965138",
+      "last_used": "2025-09-16T01:31:15.151467"
+    },
+    "conveying a quiet, reflective mood. Outfit: Dress the subject in a black leather jacket": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.967482",
+      "last_used": "2025-09-16T01:31:15.154466"
+    },
+    "layered over a red textured sweater, with the lower portion of blue jeans slightly visible.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.969009",
+      "last_used": "2025-09-16T01:31:15.157467"
+    },
+    "Keep the outfit textures and folds consistent with real fabric physics under the lighting": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.970016",
+      "last_used": "2025-09-16T01:31:15.161468"
+    },
+    "conditions. Face & Hair (Use from Selfie): Replace the original subject's face with the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.972202",
+      "last_used": "2025-09-16T01:31:15.166468"
+    },
+    "face from the uploaded selfie, keeping your facial features, expression, and proportions": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.974076",
+      "last_used": "2025-09-16T01:31:15.169469"
+    },
+    "exactly the same. Do not stylize or morph the face. However: Make the skin fair,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.975082",
+      "last_used": "2025-09-16T01:31:15.172469"
+    },
+    "smooth, and flawless while keeping all natural facial details intact. Style the hair to be": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.976082",
+      "last_used": "2025-09-16T01:31:15.174470"
+    },
+    "medium-length, dark, and slightly wavy, styled naturally to fall gently over the forehead": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.978213",
+      "last_used": "2025-09-16T01:31:15.177466"
+    },
+    "and side. Important Instruction to Follow : Make sure to copy and keep all the face": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.980213",
+      "last_used": "2025-09-16T01:31:15.179468"
+    },
+    "characters as itself from the uploaded reference image. Ultra-high resolution": {
+      "count": 8,
+      "first_used": "2025-09-16T01:08:05.981212",
+      "last_used": "2025-09-16T01:31:15.474073"
+    },
+    "15, Create a retro, vintage-inspired image - grainy yet bright with": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.984358",
+      "last_used": "2025-09-16T01:31:15.188486"
+    },
+    "little sun rays based on the reference picture. The boy": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.986355",
+      "last_used": "2025-09-16T01:31:15.190486"
+    },
+    "should be wearing a light maroon shirt, paired with plated off": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.987356",
+      "last_used": "2025-09-16T01:31:15.192487"
+    },
+    "white pants styled in a Pinterest-inspired aesthetic. The vibe": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.989354",
+      "last_used": "2025-09-16T01:31:15.195486"
+    },
+    "must capture the essence of a 90s movie dark-brown-haired": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.990363",
+      "last_used": "2025-09-16T01:31:15.197486"
+    },
+    "baddie, hair waving by a windy, romantic atmosphere.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.992392",
+      "last_used": "2025-09-16T01:31:15.200488"
+    },
+    "Standing under the aesthetic street light and reading book as": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.994388",
+      "last_used": "2025-09-16T01:31:15.202487"
+    },
+    "a few leaves blow in the air, while dramatic contrasts add": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.995629",
+      "last_used": "2025-09-16T01:31:15.205425"
+    },
+    "mystery and artistry to the scene, creating a moody yet": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.996639",
+      "last_used": "2025-09-16T01:31:15.207424"
+    },
+    "enchanting. Important Instruction to Follow : Make sure to": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.998925",
+      "last_used": "2025-09-16T01:31:15.210425"
+    },
+    "copy and keep all the face characters as itself from the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:05.999922",
+      "last_used": "2025-09-16T01:31:15.212425"
+    },
+    "16, Create a retro, vintage-inspired image - grainy yet bright -": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.004729",
+      "last_used": "2025-09-16T01:31:15.220425"
+    },
+    "based on the reference picture.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.007199",
+      "last_used": "2025-09-16T01:31:15.222425"
+    },
+    "The boy should be wearing a white shirt with small brown": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.008492",
+      "last_used": "2025-09-16T01:31:15.225424"
+    },
+    "flower prints, paired with plated beige pants styled in a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.009541",
+      "last_used": "2025-09-16T01:31:15.227426"
+    },
+    "Pinterest-inspired aesthetic. The vibe must capture the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.011539",
+      "last_used": "2025-09-16T01:31:15.230424"
+    },
+    "essence of a 90s movie dark-brown-haired baddie, hair": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.014387",
+      "last_used": "2025-09-16T01:31:15.232426"
+    },
+    "waving by a windy, romantic atmosphere. He is sitting on a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.015396",
+      "last_used": "2025-09-16T01:31:15.235425"
+    },
+    "wooden bench as a few leaves blow in the air, while dramatic": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.017393",
+      "last_used": "2025-09-16T01:31:15.237425"
+    },
+    "contrasts add mystery and artistry to the scene, creating a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.018393",
+      "last_used": "2025-09-16T01:31:15.239424"
+    },
+    "moody yet enchanting. Important Instruction to Follow :": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.020394",
+      "last_used": "2025-09-16T01:31:15.242424"
+    },
+    "18, Hyper-realistic, cinematic image of a stylish young Indian": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.026409",
+      "last_used": "2025-09-16T01:31:15.252424"
+    },
+    "man(match the face 100% to the upload image) sitting at a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.028418",
+      "last_used": "2025-09-16T01:31:15.254424"
+    },
+    "dimly lit bar counter with a drink in hand. A glamorous bar": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.030038",
+      "last_used": "2025-09-16T01:31:15.257424"
+    },
+    "dancer in a sparkling outfit performs near him, her graceful": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.031363",
+      "last_used": "2025-09-16T01:31:15.259424"
+    },
+    "movements and confident expression capturing his": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.033690",
+      "last_used": "2025-09-16T01:31:15.261428"
+    },
+    "attention. The warm, moody lighting reflects off polished": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.034884",
+      "last_used": "2025-09-16T01:31:15.264510"
+    },
+    "wooden surfaces, neon signs glow in the background, and": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.036096",
+      "last_used": "2025-09-16T01:31:15.266511"
+    },
+    "the scene radiates an alluring, dramatic nightlife vibe.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.039131",
+      "last_used": "2025-09-16T01:31:15.268508"
+    },
+    "19, Ultra-realistic cinematic portrait of a person standing inside a beautifully": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.047134",
+      "last_used": "2025-09-16T01:31:15.281509"
+    },
+    "crafted wooden room, leaning slightly against a paneled wooden wall next": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.048527",
+      "last_used": "2025-09-16T01:31:15.283510"
+    },
+    "to large glass windows. He is dressed in a perfectly tailored black suit jacket": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.050953",
+      "last_used": "2025-09-16T01:31:15.285511"
+    },
+    "with a crisp white dress shirt underneath, paired with a loosely knotted": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.052112",
+      "last_used": "2025-09-16T01:31:15.288509"
+    },
+    "black tie that gives him a relaxed yet sophisticated appearance. His short,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.053415",
+      "last_used": "2025-09-16T01:31:15.290510"
+    },
+    "well-groomed hair is styled neatly Face with the face from the uploaded": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.055770",
+      "last_used": "2025-09-16T01:31:15.293507"
+    },
+    "image, keeping the facial features exactly the same. A subtle, elegant tattoo": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.057775",
+      "last_used": "2025-09-16T01:31:15.295507"
+    },
+    "is visible on the side of his neck, adding a touch of personality and edge to": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.059197",
+      "last_used": "2025-09-16T01:31:15.298507"
+    },
+    "his look. The warm sunlight from outside filters through the window, casting": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.061543",
+      "last_used": "2025-09-16T01:31:15.300510"
+    },
+    "soft golden highlights on his face and shoulders, creating a mood of quiet": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.063542",
+      "last_used": "2025-09-16T01:31:15.303507"
+    },
+    "contemplation. His gaze is directed thoughtfully out of the window toward": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.064542",
+      "last_used": "2025-09-16T01:31:15.305506"
+    },
+    "the greenery outside, as if lost in deep thought. The background showcases": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.066538",
+      "last_used": "2025-09-16T01:31:15.307506"
+    },
+    "a blurred garden view with soft natural light and shadows, while the wooden": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.069102",
+      "last_used": "2025-09-16T01:31:15.310509"
+    },
+    "window frames and paneling add texture and richness to the atmosphere.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.070509",
+      "last_used": "2025-09-16T01:31:15.312947"
+    },
+    "The overall composition is balanced, with soft lighting, warm tones, and": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.072517",
+      "last_used": "2025-09-16T01:31:15.315953"
+    },
+    "intricate details that enhance the sense of realism and emotion in the scene.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.073881",
+      "last_used": "2025-09-16T01:31:15.317955"
+    },
+    "Important Instruction to Follow : Make sure to copy and keep all the face": {
+      "count": 8,
+      "first_used": "2025-09-16T01:08:06.076015",
+      "last_used": "2025-09-16T01:31:15.472071"
+    },
+    "20, I am standing in front of a gas station at night, next to a modern silver muscle car.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.081021",
+      "last_used": "2025-09-16T01:31:15.327308"
+    },
+    "My body is facing forward, with a relaxed but confident posture. Both of my": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.082039",
+      "last_used": "2025-09-16T01:31:15.330321"
+    },
+    "hands are casually placed inside the pockets of my jacket. My legs are slightly": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.084072",
+      "last_used": "2025-09-16T01:31:15.332322"
+    },
+    "apart, with one leg bent at the knee and my weight balanced naturally. I am": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.086255",
+      "last_used": "2025-09-16T01:31:15.334322"
+    },
+    "looking directly ahead, wearing dark sunglasses that cover my eyes, which adds a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.087255",
+      "last_used": "2025-09-16T01:31:15.337321"
+    },
+    "mysterious and stylish vibe. I am dressed in a light grey bomber jacket with a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.090458",
+      "last_used": "2025-09-16T01:31:15.339322"
+    },
+    "smooth texture, worn over a plain white oversized T-shirt. My pants are dark,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.091457",
+      "last_used": "2025-09-16T01:31:15.342320"
+    },
+    "loose-fitting, slightly rolled up at the cuffs, and I am wearing chunky white": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.093461",
+      "last_used": "2025-09-16T01:31:15.344320"
+    },
+    "sneakers. Around my neck, I have a simple necklace with a small pendant. My": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.096888",
+      "last_used": "2025-09-16T01:31:15.346905"
+    },
+    "hairstyle and face remain exactly as they are in real life, unchanged. The photo is": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.098885",
+      "last_used": "2025-09-16T01:31:15.349911"
+    },
+    "taken from a slightly low angle, around waist level, making me appear taller and": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.100007",
+      "last_used": "2025-09-16T01:31:15.351912"
+    },
+    "more dominant in the frame. The camera is positioned at eye-level with me, using": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.102110",
+      "last_used": "2025-09-16T01:31:15.354911"
+    },
+    "a lens equivalent to a portrait focal length of about 85mm, giving a cinematic": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.104644",
+      "last_used": "2025-09-16T01:31:15.357915"
+    },
+    "depth of field. The background shows the bright neon lights of the gas station": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.105993",
+      "last_used": "2025-09-16T01:31:15.360497"
+    },
+    "canopy, with glowing red signage and illuminated pumps. A light mist or smoke is": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.107001",
+      "last_used": "2025-09-16T01:31:15.363504"
+    },
+    "visible in the air, enhancing the moody, cinematic atmosphere. The overall color": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.109003",
+      "last_used": "2025-09-16T01:31:15.365504"
+    },
+    "palette is cool and urban, with soft reflections on the wet asphalt. Low angle": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.111111",
+      "last_used": "2025-09-16T01:31:15.367502"
+    },
+    "Shot -35mm. Same face. Important Instruction to Follow : Make sure to copy and": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.113118",
+      "last_used": "2025-09-16T01:31:15.370503"
+    },
+    "keep all the face characters as itself from the uploaded reference image. Ultra-": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.114332",
+      "last_used": "2025-09-16T01:31:15.372505"
+    },
+    "high resolution (3024x5376+). (Ratio 9:16)and artistic.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.116380",
+      "last_used": "2025-09-16T01:31:15.375510"
+    },
+    "21, A full-body portrait of me, keeping my real face exactly the same without any": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.118597",
+      "last_used": "2025-09-16T01:31:15.377510"
+    },
+    "changes. I am standing on a grand stone staircase inside an elegant building with": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.121599",
+      "last_used": "2025-09-16T01:31:15.379510"
+    },
+    "warm golden lights in the background. My posture is confident and relaxed: I": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.122597",
+      "last_used": "2025-09-16T01:31:15.382509"
+    },
+    "stand upright, leaning slightly back, with both of my hands casually placed in the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.124975",
+      "last_used": "2025-09-16T01:31:15.384510"
+    },
+    "pockets of my trousers. My legs are relaxed, one leg slightly bent while the other": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.126984",
+      "last_used": "2025-09-16T01:31:15.386510"
+    },
+    "supports most of my weight. I am looking straight ahead, slightly upward, with a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.128448",
+      "last_used": "2025-09-16T01:31:15.389510"
+    },
+    "calm, self-assured expression. I am wearing a stylish black tailored suit with a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.130455",
+      "last_used": "2025-09-16T01:31:15.393029"
+    },
+    "smooth satin lapel, paired with a simple white crew-neck T-shirt underneath. The": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.132598",
+      "last_used": "2025-09-16T01:31:15.398029"
+    },
+    "trousers are slim-fit, slightly cropped above the ankle, and I am wearing clean": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.134600",
+      "last_used": "2025-09-16T01:31:15.402030"
+    },
+    "white sneakers with visible laces, adding a modern casual contrast to the formal": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.136600",
+      "last_used": "2025-09-16T01:31:15.407028"
+    },
+    "outfit. No additional accessories. The camera captures me from a lower angle": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.138604",
+      "last_used": "2025-09-16T01:31:15.411029"
+    },
+    "(slightly from below), making me appear taller and more imposing, at": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.140514",
+      "last_used": "2025-09-16T01:31:15.414029"
+    },
+    "approximately eye-level with the upper body. The perspective feels natural and": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.142385",
+      "last_used": "2025-09-16T01:31:15.416026"
+    },
+    "cinematic, as if shot with an 85mm portrait lens. The lighting is soft and warm,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.143390",
+      "last_used": "2025-09-16T01:31:15.418027"
+    },
+    "highlighting the textures of the suit and the details of the staircase. The": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.146396",
+      "last_used": "2025-09-16T01:31:15.423030"
+    },
+    "background is softly blurred, drawing focus to me while still showing the ornate": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.147398",
+      "last_used": "2025-09-16T01:31:15.427030"
+    },
+    "architectural details of the staircase and golden lights. same face. Ultra-realistic": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.149396",
+      "last_used": "2025-09-16T01:31:15.431028"
+    },
+    "cinematic portrait of a person standing inside a beautifully crafted wooden room,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.151402",
+      "last_used": "2025-09-16T01:31:15.434029"
+    },
+    "leaning slightly against a paneled wooden wall next to large glass windows. He is": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.153780",
+      "last_used": "2025-09-16T01:31:15.436556"
+    },
+    "dressed in a perfectly tailored black suit jacket with a crisp white dress shirt": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.155778",
+      "last_used": "2025-09-16T01:31:15.439565"
+    },
+    "underneath, paired with a loosely knotted black tie that gives him a relaxed yet": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.159258",
+      "last_used": "2025-09-16T01:31:15.441566"
+    },
+    "sophisticated appearance. His short, well-groomed hair is styled neatly Face with": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.161018",
+      "last_used": "2025-09-16T01:31:15.444565"
+    },
+    "the face from the uploaded image, keeping the facial features exactly the same. A": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.163024",
+      "last_used": "2025-09-16T01:31:15.446565"
+    },
+    "subtle, elegant tattoo is visible on the side of his neck, adding a touch of": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.166101",
+      "last_used": "2025-09-16T01:31:15.448565"
+    },
+    "personality and edge to his look. The warm sunlight from outside filters through": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.168182",
+      "last_used": "2025-09-16T01:31:15.450842"
+    },
+    "the window, casting soft golden highlights on his face and shoulders, creating a": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.170180",
+      "last_used": "2025-09-16T01:31:15.455063"
+    },
+    "mood of quiet contemplation. His gaze is directed thoughtfully out of the window": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.171488",
+      "last_used": "2025-09-16T01:31:15.457063"
+    },
+    "toward the greenery outside, as if lost in deep thought. The background": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.173858",
+      "last_used": "2025-09-16T01:31:15.460065"
+    },
+    "showcases a blurred garden view with soft natural light and shadows, while the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.176308",
+      "last_used": "2025-09-16T01:31:15.462062"
+    },
+    "wooden window frames and paneling add texture and richness to the": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.179317",
+      "last_used": "2025-09-16T01:31:15.465062"
+    },
+    "atmosphere. The overall composition is balanced, with soft lighting, warm tones,": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.182761",
+      "last_used": "2025-09-16T01:31:15.467060"
+    },
+    "and intricate details that enhance the sense of realism and emotion in the scene.": {
+      "count": 4,
+      "first_used": "2025-09-16T01:08:06.184763",
+      "last_used": "2025-09-16T01:31:15.469067"
+    }
+  },
+  "categories": {},
+  "last_updated": "2025-09-16T01:31:15.476072"
+}
